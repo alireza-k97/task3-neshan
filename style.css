@@ -18,13 +18,12 @@ body{
 header{
     height: 10vh;
 }
-header , nav , .nav-items , .path{
+header , nav ,.nav-items , .path , .box{
     display: flex;
     justify-content: center;
     align-items: center;
     font-family: 'vazir';
 }
-
 nav{
     justify-content: center;
     gap: 35px;
@@ -73,11 +72,8 @@ h1 , h2 , h3 ,h4 , p{
     background-position: center;
     background-repeat: no-repeat;
     height: 82vh;
-    width: 100vw;
-    position: relative;
 }
 .bg-img h1{
-    position: absolute;
     font-size: 3rem;
     width: 450px;
     line-height: 3.5rem;
@@ -113,19 +109,23 @@ h1 , h2 , h3 ,h4 , p{
     font-size: 18px;
     padding: 10px 35px;
 }
-.path{
+.center-page{
     margin-top: 100px;
-}
-.grid-path{
     background-color: var(--blue);
+    position: relative;
+    border-radius: 25px;
+    padding: 10px 50px;
+    width: 1024px;
+    height: 160vh;
+}
+.grid-card{
+    position: absolute;
+    top: -50px;
     direction: ltr;
     display: grid;
     place-items: center;
     grid-template-columns: repeat(2 , 1fr);
     gap: 30px;
-    border-radius: 25px;
-    width: 1150px;
-    height: 180vh;
 }
 .item{
     direction: rtl;
@@ -139,6 +139,63 @@ h1 , h2 , h3 ,h4 , p{
 .intro{
     text-align: justify;
 }
-.pic{
-    width: ;
+.gray-box{
+    background-color: var(--nav);
+    color: var(--white);
+    margin-top: 100px;
+    padding: 10px 50px;
+    width: 1024px;
+    height: 30vh;
+    border-radius: 25px;
+}
+.check-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.input{
+    width: 70%;
+    height: 40px;
+    position: relative;
+    font-family: 'vazir';
+}
+.input input{
+    width: 95%;
+    height: 100%;
+    border-radius: 25px;
+    border: none;
+    padding-right: 30px;
+}
+.input i{
+    position: absolute;
+    color: var(--nav);
+    top: 14px;
+    left: 20px;
+}
+.btn-box{
+    background-color: var(--nav);
+    border: none;
+}
+.btn-box img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+.btn-box img:hover{
+    background-color: var(--blue);
+}
+.go-map{
+    text-align: center;
+}
+.btn-go-map{
+    width: 150px;
+    margin-top: 25px;
+    background-color: var(--nav);
+    color: var(--white);
+    border: #fff solid 1px;
+    padding: 3px;
+    border-radius: 25px;
+    cursor: pointer;
 }
