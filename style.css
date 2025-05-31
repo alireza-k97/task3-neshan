@@ -18,7 +18,7 @@ body{
 header{
     height: 10vh;
 }
-header , nav ,.nav-items , .path , .box , .last-sec , .exp-box , footer{
+header , nav ,.nav-items , .path , .box , .last-sec ,.exp-box , .flex-footer{
     display: flex;
     justify-content: center;
     align-items: center;
@@ -66,12 +66,12 @@ h1 , h2 , h3 ,h4 , p{
 .info-map{
     margin-top: 30px;
 }
-.bg-img{
+.bg-first{
     background-image: url('./image/tehran.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    height: 82vh;
+    height: 90vh;
 }
 .bg-img h1{
     font-size: 3rem;
@@ -138,6 +138,10 @@ h1 , h2 , h3 ,h4 , p{
 }
 .intro{
     text-align: justify;
+    color: var(--white);
+}
+.intro p{
+    color: #9bd1f5;
 }
 .gray-box{
     background-color: var(--nav);
@@ -256,4 +260,10 @@ footer{
     color: var(--blue);
     bottom: 0px;
     right: 45px;
+}
+.end-text{
+    margin-top: 50px;
+    text-align: center;
+    font-family: 'vazir';
+    font-size: 14px;
 }
