@@ -18,7 +18,7 @@ body{
 header{
     height: 10vh;
 }
-header , nav ,.nav-items , .path , .box , .last-sec , .exp-box{
+header , nav ,.nav-items , .path , .box , .last-sec , .exp-box , footer{
     display: flex;
     justify-content: center;
     align-items: center;
@@ -55,7 +55,7 @@ a:hover{
 h1 , h2 , h3 ,h4 , p{
     font-family: 'vazir';
 }
-.nav-items{
+.nav-items , .footer-item{
     list-style: none;
     gap: 40px;
 }
@@ -220,4 +220,19 @@ h1 , h2 , h3 ,h4 , p{
 }
 .exp a:hover{
     color: var(--blue);
+}
+footer{
+    background-color: var(--white);
+    gap: 30px;
+    justify-content: space-between;
+    margin: 80px;
+}
+.footer-item{
+    line-height: 2.2rem;
+}
+.footer-item i{
+    color: var(--blue);
+}
+.footer-item a:hover{
+    color: var(--nav);
 }
