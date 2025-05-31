@@ -18,7 +18,7 @@ body{
 header{
     height: 10vh;
 }
-header , nav ,.nav-items , .path , .box{
+header , nav ,.nav-items , .path , .box , .last-sec , .exp-box{
     display: flex;
     justify-content: center;
     align-items: center;
@@ -144,7 +144,7 @@ h1 , h2 , h3 ,h4 , p{
     color: var(--white);
     margin-top: 100px;
     padding: 10px 50px;
-    width: 1024px;
+    width: 1000px;
     height: 30vh;
     border-radius: 25px;
 }
@@ -198,4 +198,26 @@ h1 , h2 , h3 ,h4 , p{
     padding: 3px;
     border-radius: 25px;
     cursor: pointer;
+}
+.exp-box{
+    width: 1300px;
+    margin-top: 80px;
+    gap: 20px;
+}
+.exp{
+    text-align: center;
+    background-color: #e9edf8;
+    width: 40%;
+    border-radius: 25px;
+    padding: 25px;
+}
+.exp img{
+    width: 80px;
+}
+.exp a{
+    font-weight: bold;
+    color: var(--nav);
+}
+.exp a:hover{
+    color: var(--blue);
 }
